@@ -18,12 +18,8 @@ C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\ArtBloomProject.RazorA
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
-C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\scopedcss\bundle\ArtBloomProject.styles.css
-C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\scopedcss\projectbundle\ArtBloomProject.bundle.scp.css
-C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\u11wxd66yc-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\m9rfoz2kbq-{0}-61n19gt1b8-61n19gt1b8.gz
-C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\sdscs8cb5k-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\6x1mta9b9o-{0}-bqjiyaj88i-bqjiyaj88i.gz
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\ro9muqlobc-{0}-c2jlpeoesf-c2jlpeoesf.gz
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\qttmknn52c-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -83,8 +79,6 @@ C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\u7oatr6jrl-
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\q7bd0r6k4v-{0}-muycvpuwrr-muycvpuwrr.gz
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\qq3nodxn05-{0}-87fc7y1x7t-87fc7y1x7t.gz
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\rkkb9jwsko-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\3ftd1qv74j-{0}-os26xmn5b7-os26xmn5b7.gz
-C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\058vjum4r2-{0}-os26xmn5b7-os26xmn5b7.gz
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\staticwebassets.development.json
@@ -95,3 +89,6 @@ C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\refint\ArtBloomProject
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\ArtBloomProject.pdb
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\ArtBloomProject.genruntimeconfig.cache
 C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\ref\ArtBloomProject.dll
+C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\ArtBloomProject.sourcelink.json
+C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\u11wxd66yc-{0}-x6f49t4t7p-x6f49t4t7p.gz
+C:\Users\ronni\ArtBloom\ArtBloomProject\obj\Debug\net10.0\compressed\sdscs8cb5k-{0}-3bgnxl369a-3bgnxl369a.gz
