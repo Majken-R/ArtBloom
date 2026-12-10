@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArtBloomProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a6847dc2487829d9b42cd9d5e2aeb61f26ba44c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1ea415f32268f548ed8197200e4811fe180b806")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArtBloomProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArtBloomProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

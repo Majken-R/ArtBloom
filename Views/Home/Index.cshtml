@@ -101,7 +101,6 @@
             <button class="profile-button" id="profileButton"
                     aria-label="Open profile menu">
                 <span class="profile-avatar">A</span>
-                <span class="chevron">⌄</span>
             </button>
 
         </div>
@@ -175,6 +174,7 @@
 
         <!-- Discover art -->
         <section class="feature-card discover panel" id="gallery">
+            <img class="feature-art discover-art" src="/images/pretty-flowers-enhanced.png" alt="" aria-hidden="true" loading="lazy" />
 
             <div class="feature-copy">
                 <h2>Discover art</h2>
@@ -242,15 +242,45 @@
                 </p>
 
                 <a class="button button-primary" href="#community">
-                    Explore community <span>→</span>
+                    Join community <span>→</span>
                 </a>
             </div>
 
 
         </section>
 
-        <footer class="footer">
-            Made for the love of making <span>✿</span>
+        <footer class="footer" id="contact">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a class="footer-logo" href="#home" aria-label="ArtBloom home">
+                        <img src="/images/ArtBloom-logo-transparent.png" alt="ArtBloom" loading="lazy" />
+                    </a>
+                    <p>A creative space to discover art, share ideas, and grow together.</p>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <h2>Explore</h2>
+                    <a href="#home">Home</a>
+                    <a href="#explore">Categories</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#create">Create</a>
+                </nav>
+
+                <section class="footer-contact">
+                    <h2>Contact us</h2>
+                    <p>Questions, feedback, or collaboration ideas? Get in touch with the ArtBloom team.</p>
+                </section>
+
+                <section class="footer-credits">
+                    <h2>Credits</h2>
+                    <p>Designed and built with care by the ArtBloom team.</p>
+                </section>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© @DateTime.Now.Year ArtBloom</span>
+                <span>Made for the love of making <b aria-hidden="true">✿</b></span>
+            </div>
         </footer>
 
     </main>
